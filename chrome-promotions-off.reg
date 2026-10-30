@@ -1,0 +1,5 @@
+; Chrome 的新功能推广弹窗，关掉（需管理员导入）
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome]
+"PromotionsEnabled"=dword:00000000
